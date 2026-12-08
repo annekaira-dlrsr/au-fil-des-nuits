@@ -1,0 +1,910 @@
+/*Anne Kaira del Rosario*/
+
+body {
+    background-image:url("../images/arriere-plan.png") ;
+    height: 900px;
+    background-size: cover;
+    background-position: center 105px;
+    background-repeat: no-repeat;
+    color: #C5CCDA;
+    background-color: #101623;
+    font-family: "Linux Biolinum G";
+}
+
+
+body p {
+    margin-left: 55px;
+    font-size: 23px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+
+.ruban{
+    width: 450px;
+    height:150px;
+    margin-left: 60px;
+}
+
+.ctaNuit{
+    display: inline-block;
+    position:relative ;
+    /*top: 30px;*/
+    bottom: 30px;
+    margin-left: 55px;
+    background: linear-gradient(#9976B7,#D49BBE );
+    color: #182235;
+    border-radius: 50px;
+    padding: 20px 30px;
+    margin-top: 35px;
+    margin-bottom: 55px;
+    font-size: 17px;
+}
+
+.ctaPartage{
+
+    bottom: 30px;
+    margin-left: 55px;
+    background-color: #D49BBE;
+    color: #182235;
+    border-radius: 50px;
+    padding: 20px 30px;
+    margin-top: 35px;
+    margin-bottom: 55px;
+    font-size: 17px;
+}
+.ctaReve{
+    display: inline-block;
+    position:relative ;
+    /*top: 30px;*/
+    bottom: 30px;
+    margin-left: 15px;
+    color: white;
+    border: #C5CCDA solid 1px;
+    border-radius: 50px;
+    padding: 20px 55px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+
+a {
+    color: #242424;
+    text-decoration: none;
+    font-size: 19px;
+
+}
+
+a:hover{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+/*
+
+Aide IA : ChatGPT
+
+Objet : assistance pour le hover sur le logo
+
+Référence : voir Annexe IA
+
+*/
+
+header img {
+    width: 60px;
+    height: 60px;
+    transition: transform 0.4s ease, filter 0.4s ease;
+    cursor: pointer;
+}
+
+header img:hover {
+    transform: scale(1.12) rotate(-10deg);
+    filter: drop-shadow(0 0 8px #E5C9DC);
+}
+
+.logoConteneur{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom:10px ;
+    border-bottom: 2px solid #828CA5;
+    margin-bottom: 10px;
+    background-color: #101623;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    background-color: #828CA5;
+
+    padding: 15px 25px;
+    border: 1px solid #A8AEC0;
+    border-radius: 20px;
+    margin-top: 20px ;
+}
+
+nav a{
+    color: #101623;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.ancreParalysie{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+}
+
+.ancreParalysie a {
+    color: #D8C5EA;
+}
+
+
+h2{
+    font-size: 55px;
+    margin-left: 50px;
+    color: #E2E5ED;
+    font-weight: lighter;
+    margin-top: 90px;
+}
+
+.soustitre{
+    color: #9976B7;
+    font-style: oblique;
+}
+
+.surtitre{
+    color: #9976B7;
+    font-style: oblique;
+    font-size: 18px;
+}
+.surtitreFaire{
+    color: #6F91B5;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.bouttonsPages img{
+    align-items: flex-end;
+    width: 75px;
+    object-fit: cover;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 35px;
+}
+
+.bouttonsPages{
+    display: flex;
+    justify-content: space-between ;
+}
+
+div a{
+    margin: 15px;
+}
+
+footer a{
+    color: #828CA5;
+    text-decoration: none;
+    padding: 2px 5px;
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: solid 2px #828CA5;
+    background-color: #101623;
+    color: #C5CCDA;
+}
+footer {
+    margin-right: -30px;
+    margin-left: -20px;
+    margin-top: 5px;
+    font-size: 17px;
+    padding-left: 20px;
+    padding-right: 30px;
+}
+
+h3{
+    margin-left: 20px;
+    font-size: 19px;
+}
+h4{
+    margin-left: 50px;
+    font-size: 28px;
+}
+
+.droits{
+    font-size: 19px;
+}
+
+.lesommeil{
+    font-size: 35px;
+    margin-top: 30px ;
+}
+
+.txtsommeil{
+    font-size: 25px;
+}
+
+
+.gras{
+    font-weight: bolder;
+    background-color: rgba(130, 140, 165, 0.3);;
+}
+
+.conteneur img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.conteneur {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+    /*justify-content: flex-start;*/
+    margin-left: 50px;
+    padding-bottom: 30px;
+}
+
+.box{
+    width: 380px;
+    background-color: #182235;
+    border: 1px solid #242424;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.conteneur h4 {
+    color: #C5CCDA;
+    font-size: 20px;
+    margin: 15px;
+    font-weight: normal;
+}
+
+
+.box h4{
+    font-weight: bold;
+    font-size: 23px;
+    color: blanchedalmond ;
+}
+
+.boxConseil{
+    background-color:#182235;
+    width: 80%;
+    border-radius: 28px;
+    /*margin-right: 10px;*/
+    /*margin-left: 20px;*/
+    padding: 15px;
+}
+
+.conteneurConseil{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    align-items: center;
+    margin-top: 30px;
+    padding-bottom: 55px;
+    margin-left: 70px;
+}
+
+.important{
+    background-color: #242A42;
+    padding: 10px;
+    border-radius: 20px;
+    color: #D8C5EA;
+    margin-right: 30px;
+}
+
+/*----------------------table---reves------------------------*/
+
+.tabReve{
+    background-color: #101623;
+    margin-top: 150px;
+    width: 1400px;
+    margin-left: auto;
+    /*margin-bottom: 30px;*/
+    margin-right: auto;
+
+}
+
+.tabReve table img{
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.tabReve td {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left:40px;
+    padding:18px ;
+    text-align: center;
+    border: 3px solid #828CA5;
+}
+
+.tabReve table{
+    display: flex;
+    justify-content: center ;
+    border-collapse: collapse;
+    margin-bottom: 50px;
+
+}
+
+.tabReve th {
+    font-size: 21px;
+    margin-left:40px;
+    padding:18px ;
+    text-align: center;
+    border: 3px solid #828CA5;
+}
+
+/*--------------------table---pralysie----------------------------*/
+
+.tdBottomLeft{
+    border-bottom-left-radius: 15px;
+}
+
+.tdBottomRight{
+    border-bottom-right-radius: 15px ;
+}
+
+.thTopLeft{
+    border-top-left-radius: 15px ;
+}
+
+.thTopRight{
+    border-top-right-radius: 15px ;
+}
+
+.lighter{
+    background-color: #202B40
+}
+
+.explParalysie table {
+    margin: auto;
+    border-spacing: 0;
+    font-size: 20px;
+
+}
+
+.explParalysie td {
+    border: solid 1px #424F69;
+    padding:22px ;
+}
+
+.explParalysie th {
+    background-color: #424E66;
+    font-weight: lighter;
+    padding:20px ;
+    color: #B293C9;
+    text-align: left;
+}
+
+/*---------------------------------------------------------*/
+
+ul{
+    font-size: 22px;
+    margin-left: 70px;
+}
+
+li{
+    margin: 15px;
+}
+
+.underline{
+    text-decoration: underline;
+}
+
+.aRetenir{
+    background-color:#101623;
+    border-radius: 20px;
+    grid-column: 2;
+    margin-right: 60px;
+    margin-bottom: 70px;
+}
+
+.aRetenir p {
+    margin: 10%;
+}
+.aRetenir h4{
+    margin: 10%;
+}
+
+.paralysie{
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 30px;
+    padding-bottom: 55px;
+}
+
+.explParalysie{
+    padding-bottom: 90px;
+    background-color: #182235;
+    padding-top: 25px;
+}
+
+
+
+.ombreParalysie {
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 15px;
+    padding-bottom: 55px;
+    background-color: #182235;
+    padding-top: 15px;
+}
+
+.ombreParalysie .aRetenir{
+    background-color:#141C2B;
+    border-radius: 20px;
+    grid-column: 2;
+    margin-right: 90px;
+    margin-bottom: 2px;
+    margin-top: 30px;
+}
+
+
+
+/*
+
+Aide IA : ChatGPT
+
+Objet : assistance pour le style de la liste .listeFacteurs
+
+Référence : voir Annexe IA
+
+*/
+
+.listeFacteurs li::before {
+        content: "✦";
+        color: #B293C9;
+        margin-right: 15px;
+}
+
+.listeFacteurs{
+    list-style: none;
+    padding-bottom: 35px;
+}
+
+/*--------------------------FORUM-------------------------------*/
+
+textarea{
+    margin-top: 20px;
+    width: 830px;
+    height: 270px;
+    background-color: #111A2B;
+    border: #343B55 solid 1px;
+    color: #A8AEC0;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 15px;
+}
+
+
+form{
+   background-color: #182235;
+    padding-right: 60px;
+    margin: 30px;
+    border-radius:20px ;
+}
+
+fieldset{
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+
+.infoReve{
+    display: flex;
+    justify-content: stretch;
+}
+
+.text, .date{
+    margin-top: 3px;
+    width: 370px;
+    height: 20px;
+    background-color: #111A2B;
+    border: #343B55 solid 1px;
+    color: #A8AEC0;
+    padding: 20px;
+    font-size: 15px;
+    border-radius: 15px;
+}
+
+.titreForum{
+    font-weight: lighter;
+    font-style: italic;
+}
+
+form p{
+    font-size: 20px;
+    color: #828CA5;
+    margin-top: 60px;
+}
+
+.positionTitre{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkbox-container p {
+    font-size: 17px;
+    margin-left: 20px;
+}
+
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-left: 55px;
+}
+
+.checkbox-option input {
+    display: none;
+}
+
+.checkbox-option{
+    margin-bottom: 40px;
+
+}
+
+.checkbox-option span {
+    padding: 12px 20px;
+    border: 1px solid #343D54;
+    border-radius: 40px;
+    background-color: #202B40;
+    color: #B9C1D0;
+    transition: 0.3s;
+}
+
+.checkbox-option input:checked + span {
+    background-color: #303D59;
+    border-color: #7C91B8;
+    color: white;
+}
+
+.checkbox-option span:hover {
+    border-color: #7C91B8;
+}
+
+.radio-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-left: 55px;
+    margin-bottom: 60px;
+}
+
+.radio-container p{
+
+
+}
+
+.radio-option input {
+    display: none;
+}
+
+.radio-option span {
+    padding: 12px 20px;
+    border: 1px solid #343D54;
+    border-radius: 10px;
+    background-color: #202B40;
+    color: #B9C1D0;
+    transition: 0.3s;
+}
+
+.radio-option input:checked + span {
+    background-color: #303D59;
+    border-color: #7C91B8;
+    color: white;
+}
+
+.radio-option span:hover {
+    border-color: #7C91B8;
+}
+
+
+.bouttonEnvoyer{
+    margin-left: 55px;
+    background-color: #86669F;
+    padding: 10px 15px 10px 15px;
+    border-radius: 10px;
+    margin-bottom: 45px;
+    border: none;
+    margin-right: 10px;
+    font-size: 20px;
+    color: #242A42;
+    font-family: "Arial Rounded MT Bold";
+
+}
+
+.bouttonSupprimer{
+    background-color: #182235;
+    border: none;
+    color: #C5CCDA;
+    font-size:20px;
+    font-family: "Arial Rounded MT Bold";
+    border-radius: 10px;
+    padding: 10px 15px 10px 15px;
+}
+
+.bouttonEnvoyer:hover{
+    background-color: #A58ABF;
+}
+
+.bouttonSupprimer:hover{
+    border: #424E66 1px solid;
+}
+
+/*--------------BOITIER SOUVENIR et MISE EN PAGE-----------------*/
+
+.listSouvenir{
+    color: #9976B7;
+    font-weight: bold;
+    font-size: 20px;
+    margin-right:20px ;
+}
+
+.soustitreSouvenir{
+    color: #9976B7;
+    font-style: oblique;
+    font-size: 16px;
+}
+
+.aideSouvenir{
+    background-color: #181B2C;
+    border-radius: 20px;
+    padding-top:10px ;
+    padding-bottom: 30px;
+    width: 500px;
+    height: 350px;
+    padding-right: 20px;
+    margin-top: 30px;
+}
+
+.forum{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.pSouvenir{
+    color: #A8AEC0;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.aideSouvenir p{
+    font-size: 16px;
+}
+
+/*------------------GALERIE-------------*/
+
+
+/*
+
+Aide IA : ChatGPT
+
+Objet : assistance pour la mise en page de la galerie
+
+Référence : voir Annexe IA
+
+*/
+
+.rappel{
+    background-color: #262243;
+    border-radius: 15px;
+    color: #C9BFFF;
+    margin-right: 500px;
+    margin-left: 500px;
+    display: flex;
+    justify-content:center ;
+    margin-top: 100px;
+    padding: 10px;
+}
+
+.contenuGalerie{
+    display: grid;
+    grid-template-columns: 1.65fr 0.95fr;
+    gap: 20px;
+    align-items: start;
+    margin-top: 180px;
+    margin-left: 50px;
+}
+
+.galerie{
+    min-width:0;
+}
+
+.enteteGalerie{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.enteteGalerie h2{
+    font-size: 25px;
+    color: #A8AEC0;
+    margin-left: 10px;
+}
+
+.enteteGalerie p{
+    font-size: 15px;
+    color: #A5ADC2;
+}
+
+.grilleGalerie{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+
+.carte{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    padding: 19px;
+    background-color:#1B2034 ;
+    border: 1px solid #30364D;
+    border-radius: 15px;
+    min-height: 170px;
+}
+
+.carte :hover{
+    transition: 0.2s;
+    /*bouge le texte lors du hover*/
+    transform: translateY(-3px);
+}
+
+.carte:focus {
+    outline: 1px solid #BDA7EF;
+}
+
+.categorie {
+    width: fit-content;
+    padding: 5px 9px;
+    background-color: #302A48;
+    color: #C6B4E8;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+.auteur {
+    color: #A5ADC2;
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.carte h3 {
+    font-weight: normal;
+    font-size: 21px;
+
+    color: #E0D9EB;
+
+    margin-top: 12px;
+    margin-bottom: -15px;
+}
+
+.carte p {
+    color: #A5ADC2;
+    font-size: 21px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.lire {
+    color: #D0C3E9;
+    font-size: 18px;
+
+    margin-top: auto;
+}
+
+
+.zonePanneau {
+    margin-top: 75px;
+    background-color: #1B2034;
+    border: 1px solid #30364D;
+    border-radius: 15px;
+
+}
+
+.fermer {
+    text-decoration: none;
+    color: #A5ADC2;
+    font-size: 29px;
+}
+
+.fermer:hover {
+    color: white;
+}
+
+.contenuPanneau {
+    padding: 22px;
+
+}
+
+.contenuPanneau h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 32px;
+    line-height: 1.2;
+
+    color: #E0D9EB;
+
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+
+.typeRecit {
+    color: #A5ADC2;
+    font-size: 17px;
+    margin-left: 20px;
+}
+
+.barrePanneau{
+    margin-top: 35px;
+    margin-right: 30px;
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 21px;
+    padding: 20px;
+    border-bottom: 1px solid #828CA5;
+}
+
+
+.barrePanneau a{
+    margin-top: -10px;
+}
+
+.informations {
+    gap: 7px;
+    color: #A5ADC2;
+    font-size: 21px;
+    margin-bottom: 25px;
+
+}
+
+.contenuPanneau p {
+    color: #C4C5D2;
+    font-size: 23px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/*Cacher tous les panneaux*/
+.panneau {
+    display: none;
+}
+
+
+/*Afficher le panneau ciblé*/
+.panneau:target {
+    display: block;
+}
+
+/* Message affiché par défaut */
+.panneauAccueil {
+    display: block;
+}
+
+/* Cacher le message d'accueil quand un rêve est sélectionné */
+.zonePanneau:has(.panneau:target) .panneauAccueil {
+    display: none;
+}

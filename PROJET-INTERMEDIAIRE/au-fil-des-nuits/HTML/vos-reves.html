@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!--Anne Kaira del Rosario-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vos rêves</title>
+    <link href="../CSS/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="logoConteneur">
+        <a href="../accueil.html"><img src="../images/Logo.png" alt="Logo Au fil des nuits"></a>
+        <h1>Au fil des nuits</h1>
+    </div>
+    <nav>
+        <a href="../accueil.html">Accueil</a>
+        <a href="../HTML/sommeil.html">Le sommeil</a>
+        <a href="../HTML/reves.html">Les rêves</a>
+        <a href="../HTML/paralysie.html">Paralysie de sommeil</a>
+        <a href="../HTML/galerie.html">Galerie de rêves</a>
+        <a href="../HTML/vos-reves.html">Vos rêves</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Avant que le rêve ne s'efface</h2>
+    <p class="soustitre">Une image, une sensation, une histoire entière. Raccontez ce dont vous vous souvenez.</p>
+
+    <section class="forum">
+        <form method="get" action="">
+            <fieldset class="form">
+                <h4 class="titreForum">Raconter mon rêve</h4>
+                <div class="infoReve">
+                    <p class="positionTitre">
+                        <label for="titre">Titre du rêve</label>
+                        <input type="text" name="titre" id="titre" class="text" required placeholder="Donne un nom a ce souvenir">
+                    </p>
+
+                    <p class="positionTitre">
+                        <label for="date">Nuit du</label>
+                        <input type="date" name="date" id="date" class="date">
+                    </p>
+                </div>
+                <div class="radio-container">
+                    <label class="radio-option">
+                        <input type="radio" name="typeReve" value="ordinaire">
+                        <span>Rêve ordinaire</span>
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="typeReve" value="lucide">
+                        <span>Lucide</span>
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="typeReve" value="paralysie">
+                        <span>Paralysie du sommeil</span>
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="typeReve" value="cauchemar">
+                        <span>Cauchemar</span>
+                    </label>
+
+                    <label class="radio-option">
+                        <input type="radio" name="typeReve" value="autre">
+                        <span>Autre</span>
+                    </label>
+                </div>
+
+                <p>
+                    <label for="reve">Ce dont je me souviens</label> <br>
+                    <textarea name="reve" id="reve" required placeholder="Tout commence par..."></textarea> <br>
+                </p>
+
+                <p> Après le rêve je me sentais </p>
+
+                <div class="checkbox-container">
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="sentiment" value="apaisee">
+                        <span>Apaisé(e)</span>
+                    </label>
+
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="sentiment" value="heureux">
+                        <span>Heureux(se)</span>
+                    </label>
+
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="sentiment" value="fatigue">
+                        <span>Fatigué(e)</span>
+                    </label>
+
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="sentiment" value="inquiet">
+                        <span>Inquiet(ète)</span>
+                    </label>
+
+                    <label class="checkbox-option">
+                        <input type="checkbox" name="sentiment" value="intrigue">
+                        <span>Intrigué(e)</span>
+                    </label>
+                </div>
+
+                <p class="positionTitre">
+                    <label for="pseudonyme">Votre pseudonye</label>
+                    <input type="text" name="pseudonyme" id="pseudonyme" class="text" placeholder="Si vous shouhaiter rester anonyme écrivez : Anonyme">
+                </p>
+                <input type="submit" value="Envoyer mon rêve" class="bouttonEnvoyer">
+                <input type="reset" value="Effacer le brouillon" class="bouttonSupprimer">
+
+            </fieldset>
+        </form>
+        <div class="aideSouvenir">
+            <h4> ✧Le fil du souvenir</h4>
+            <p class="pSouvenir">Pas besoin de tout reconstruire. Laissez-vous guider par ce qui reste.</p>
+            <p>
+                <span class="listSouvenir">01</span>Où étiez vous? Quelle lumière, quels sons?<br>
+                <span class="listSouvenir">02</span>Une personne, un objet, un détail vous a-t-il marqué ?<br>
+                <span class="listSouvenir">03</span>Que ressentiez-vous dans le rêve, puis au reveil ?
+            <p>
+            <p class="soustitreSouvenir">Les rêves n'ont pas besoin d'être logiques pour être racontés.</p>
+        </div>
+
+    </section>
+
+    <section class="bouttonsPages">
+        <a href="galerie.html"><img src="../images/boutton-precedent.png" alt="boutton permettant d'aller à la page précédente" title="Page précédente"></a>
+    </section>
+</main>
+
+<footer>
+    <div>
+        <h3>☾ Au fil des nuits ✧</h3>
+    </div>
+    <div>
+        <a href="../HTML/sommeil.html">Le sommeil</a>
+        <a href="../mention-legales.docx">Mentions légales</a>
+        <a href="mailto:anne.dlrsr@eduge.ch">Nous contacter</a>
+        <a href="../HTML/vos-reves.html">Ecrire un rêve</a>
+    </div>
+    <div>
+        <p class="droits"> © 2026 — Tous droits réservés
+            ☁️ ⋆｡°✩ ☾ ✧</p>
+    </div>
+</footer>
+</body>
+</html>
